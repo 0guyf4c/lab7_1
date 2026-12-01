@@ -1,7 +1,15 @@
 <Solution>
   <Project Path="ClassLibrary1/ClassLibrary1.csproj" Id="23420ad5-25ac-48c0-bf39-bed40d51622f" />
+  <Project Path="lab2_1/lab2_1.csproj" Id="0d5b1b3d-4f21-47ed-ad0a-c8975931f271" />
+  <Project Path="lab3_1/lab3_1.csproj" Id="b7bc0461-2d9a-4410-9243-c645ef4cdea8" />
+  <Project Path="lab3_2/lab3_2.csproj" Id="d7b3620d-9a7e-4dd5-9caf-1ea8af427347" />
+  <Project Path="lab3_3/lab3_3.csproj" Id="955c598e-18a4-44d8-a4d0-657e8c1065cf" />
+  <Project Path="lab3_4/lab3_4.csproj" Id="9acce018-e97f-48ab-9828-43f16ac3b2e8" />
+  <Project Path="lab5_1/lab5_1.csproj" Id="dea2fe53-101c-4e0c-8e84-c89898680872" />
+  <Project Path="lab6 1/lab6 1.csproj" Id="bf203259-9648-4f84-8c0c-a858c49af02e" />
   <Project Path="lab6_1/lab6_2.csproj" Id="26dc0401-8000-49ee-b24e-2c12034f40e3" />
   <Project Path="lab7_1/lab7_1.csproj" Id="b68255f9-94b9-42de-8803-6d833a181a74" />
+  <Project Path="lab8_1/lab8_1.csproj" Id="abeb789c-590f-4d49-b357-ee6cb16a4efa" />
   <Project Path="lab9_1/lab9_1.csproj" Id="eacda94a-14c6-4879-a249-b34b11cefe6e" />
   <Project Path="OOP/OOP.csproj" Id="2fdbc157-11ca-4b46-a3e2-35d03a77bf7f" />
   <Project Path="structures/structures.csproj" Id="ee843c11-41f0-4e64-b7b9-ff0df8aad64a" />
