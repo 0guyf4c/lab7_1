@@ -27,6 +27,7 @@ class Cost
     {
         return price * kolichestvo;
     }
+
     public void Print()
     {
         Console.WriteLine($"Цена товара {price} руб , количество {kolichestvo}, общая стоимость {ObCost()} руб");
