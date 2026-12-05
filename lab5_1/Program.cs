@@ -1,4 +1,4 @@
-﻿char[] text = "Привет!!! Как дела??? 123... Хорошо.".ToCharArray();
+﻿char[] text = "привет... здарова?? пока!".ToCharArray();
 int maxLength = 0;
 int currentLength = 0;
         foreach (char c in text)
