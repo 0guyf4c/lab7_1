@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="ClassLibrary1/ClassLibrary1.csproj" Id="23420ad5-25ac-48c0-bf39-bed40d51622f" />
+  <Project Path="lab11/lab11.csproj" Id="a4782c9d-cb1c-4731-aa6b-6b53853193e7" />
   <Project Path="lab2_1/lab2_1.csproj" Id="0d5b1b3d-4f21-47ed-ad0a-c8975931f271" />
   <Project Path="lab3_1/lab3_1.csproj" Id="b7bc0461-2d9a-4410-9243-c645ef4cdea8" />
   <Project Path="lab3_2/lab3_2.csproj" Id="d7b3620d-9a7e-4dd5-9caf-1ea8af427347" />
@@ -13,6 +14,7 @@
   <Project Path="lab9_1/lab9_1.csproj" Id="eacda94a-14c6-4879-a249-b34b11cefe6e" />
   <Project Path="nasledovanie/nasledovanie.csproj" Id="3f440611-65aa-4683-bc43-cc350158c896" />
   <Project Path="OOP/OOP.csproj" Id="2fdbc157-11ca-4b46-a3e2-35d03a77bf7f" />
+  <Project Path="polimorphism/polimorphism.csproj" Id="2b3bd6de-f0a1-44e3-ab59-3876d6ba489f" />
   <Project Path="structures/structures.csproj" Id="ee843c11-41f0-4e64-b7b9-ff0df8aad64a" />
   <Project Path="vizov/vizov.csproj" />
 </Solution>
