@@ -1,9 +1,9 @@
 ﻿Console.Write("Введите дату последнего звонка (дд.мм.гггг): ");
-string dateInput = Console.ReadLine();
+string dateinput = Console.ReadLine();
 Console.Write("Введите время последнего звонка (чч:мм): ");
-string timeInput = Console.ReadLine();
-string fullInput = dateInput + " " + timeInput;
-    if (DateTime.TryParse(fullInput, out DateTime lastCall))
+string timeinput = Console.ReadLine();
+string fullinput = dateinput + " " + timeinput;
+    if (DateTime.TryParse(fullinput, out DateTime lastCall))
         {
             DateTime expiration = lastCall.AddYears(1);
             Console.WriteLine();
